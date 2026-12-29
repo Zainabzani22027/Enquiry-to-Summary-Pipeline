@@ -1,4 +1,4 @@
-DAY 5 — WEEK 1 DEMO
+
 Ilm Academy Enquiry-to-Summary Pipeline
 
 Quick start:
