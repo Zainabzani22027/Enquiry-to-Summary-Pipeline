@@ -1,0 +1,17 @@
+﻿enquiry_id,student_name,email,category,urgency,message
+E002,Sara Ahmed,sara@example.com,Fees,Normal,What is the fee for the graphic design course?
+E003,Hassan Raza,hassan@example.com,General / Unclear,High,I submitted my admission form yesterday but no confirmation received.
+E004,Mina Noor,mina@example.com,Course Information,Normal,Do you offer online classes for beginners?
+E005,Usman Ali,usman@example.com,Complaint,High,Your team has ignored my messages for days. I am very upset!
+E006,Ayesha Malik,ayesha@example.com,Course Information,Normal,Can you tell me the duration and schedule of the web development course?
+E007,Bilal Shah,bilal.shah@example.com,Admission & Payment,High,I paid the admission fee but my payment is not showing.
+E008,Noor Fatima,noor@example.com,General / Unclear,Normal,I need help. Please guide me.
+E010,Maryam Javed,maryam@example.com,Course Information,Normal,Please share the current admission requirements for UI UX course.
+E011,Zain Ali,zain@example.com,Technical Support,High,I cannot log in to the student portal. It says invalid password.
+E012,Hina Tariq,hina@example.com,Fees,Normal,Can I get a discount? It is too expensive for me.
+E013,Daniyal Khan,daniyal@example.com,Course Information,Normal,I want to know which courses are available this month.
+E016,Laiba Aslam,laiba@example.com,General / Unclear,Normal,Can you tell me about your academy?
+E017,Omar Farooq,omar@example.com,Admission & Payment,Normal,I need the exact fee and payment account details before I transfer money.
+E018,Sana Rauf,sana@example.com,Technical Support,High,The website enquiry form keeps giving me an error.
+E019,Ahmed Raza,ahmed@example.com,Admission & Payment,High,Please cancel my application and confirm that it is cancelled.
+E020,Maham Aziz,maham@example.com,Course Information,Normal,Is there any weekend batch for data analytics?

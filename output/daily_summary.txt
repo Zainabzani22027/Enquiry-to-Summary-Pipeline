@@ -1,0 +1,42 @@
+ILM ACADEMY — DAILY ENQUIRY SUMMARY
+Generated from: input\sample_enquiries_messy.csv
+Total enquiries: 20
+
+COUNTS BY CATEGORY
+- Admission & Payment: 3
+- Complaint: 1
+- Course Information: 9
+- Fees: 2
+- General / Unclear: 3
+- Technical Support: 2
+
+URGENT ITEMS — 7 (listed first)
+- [E003] Hassan Raza | General / Unclear | I submitted my admission form yesterday but no confirmation received.
+- [E005] Usman Ali | Complaint | Your team has ignored my messages for days. I am very upset!
+- [E007] Bilal Shah | Admission & Payment | I paid the admission fee but my payment is not showing.
+- [E011] Zain Ali | Technical Support | I cannot log in to the student portal. It says invalid password.
+- [E015] Farhan Ahmed | Course Information | My certificate has not arrived after completing the course.
+- [E018] Sana Rauf | Technical Support | The website enquiry form keeps giving me an error.
+- [E019] Ahmed Raza | Admission & Payment | Please cancel my application and confirm that it is cancelled.
+
+HUMAN REVIEW REQUIRED — 16
+- [E002] Sara Ahmed | Fees | What is the fee for the graphic design course?
+- [E003] Hassan Raza | General / Unclear | I submitted my admission form yesterday but no confirmation received.
+- [E004] Mina Noor | Course Information | Do you offer online classes for beginners?
+- [E005] Usman Ali | Complaint | Your team has ignored my messages for days. I am very upset!
+- [E006] Ayesha Malik | Course Information | Can you tell me the duration and schedule of the web development course?
+- [E007] Bilal Shah | Admission & Payment | I paid the admission fee but my payment is not showing.
+- [E008] Noor Fatima | General / Unclear | I need help. Please guide me.
+- [E010] Maryam Javed | Course Information | Please share the current admission requirements for UI UX course.
+- [E011] Zain Ali | Technical Support | I cannot log in to the student portal. It says invalid password.
+- [E012] Hina Tariq | Fees | Can I get a discount? It is too expensive for me.
+- [E013] Daniyal Khan | Course Information | I want to know which courses are available this month.
+- [E016] Laiba Aslam | General / Unclear | Can you tell me about your academy?
+- [E017] Omar Farooq | Admission & Payment | I need the exact fee and payment account details before I transfer money.
+- [E018] Sana Rauf | Technical Support | The website enquiry form keeps giving me an error.
+- [E019] Ahmed Raza | Admission & Payment | Please cancel my application and confirm that it is cancelled.
+- [E020] Maham Aziz | Course Information | Is there any weekend batch for data analytics?
+
+NOTE: This script classifies sample text using transparent keyword rules.
+Human staff must verify records, policies, fees and reply drafts.
+No replies are generated or sent automatically.

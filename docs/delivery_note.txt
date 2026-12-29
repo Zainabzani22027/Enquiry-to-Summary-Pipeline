@@ -1,0 +1,39 @@
+DAY 5 DELIVERY NOTE
+Ilm Academy — Enquiry-to-Summary Pipeline
+Date: 29 December 2026
+
+WHAT IT DOES
+This small, rerunnable Python pipeline processes 20 fictional student enquiries from a deliberately messy CSV. It trims extra spaces, normalizes names and email addresses, assigns a category using transparent keyword rules, marks urgency, and flags cases requiring human review. It creates separate, inspectable outputs: a cleaned CSV, a daily summary, and a human-review CSV. Each record retains its enquiry_id so a reviewer can trace it from the original input into the outputs.
+
+HOW TO RUN (EXACT STEPS)
+1. Download and extract the ZIP to a folder on your computer.
+2. Install Python 3 if it is not already installed. No extra Python packages are required.
+3. Open Command Prompt (Windows) or Terminal (Mac/Linux).
+4. Change directory into the extracted Day5_Enquiry_to_Summary_Pipeline folder.
+   Example on Windows: cd Desktop\Day5_Enquiry_to_Summary_Pipeline
+5. Run: python pipeline.py
+   If your computer uses the Python launcher, run: py pipeline.py
+6. Open output/cleaned_enquiries.csv to inspect normalized records and categories.
+7. Open output/daily_summary.txt to see category counts, urgent items first, and the separate human-review section.
+8. Open output/human_review.csv to inspect every record flagged for staff review.
+9. To rerun, edit or replace input/sample_enquiries_messy.csv and run the same command again.
+
+WHAT IT DELIBERATELY DOES NOT DO
+- It does not connect to a live academy system, inbox, database or external API.
+- It does not verify student identities, application/payment records, current fees, policies or course schedules.
+- It does not generate or send replies automatically.
+- It does not make admission, refund, discount or payment decisions.
+- The Day 4 Prompt V2 is included as a documented human-assisted draft step only. Staff must review the AI draft before sending; nothing is auto-sent.
+
+KNOWN LIMITATION
+Categorization and urgency use simple keyword rules. A message with unusual wording, spelling mistakes, sarcasm or multiple topics may be placed in the wrong category or urgency level. Staff should inspect the original message and the human-review list, and update the rules when new enquiry patterns appear.
+
+TRACEABILITY
+- Original input: input/sample_enquiries_messy.csv
+- Cleaned records: output/cleaned_enquiries.csv
+- Daily summary: output/daily_summary.txt
+- Review queue: output/human_review.csv
+- Stable record key: enquiry_id (E001–E020)
+
+SAFETY
+Human review is required before acting on complaints, unclear enquiries, and matters involving official records or policy details. No message is sent by this pipeline.

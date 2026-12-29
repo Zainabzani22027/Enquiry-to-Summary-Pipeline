@@ -1,0 +1,8 @@
+DAY 5 WALKTHROUGH
+
+01_messy_input.png — Messy source CSV with 20 fictional enquiries and stable IDs.
+02_cleaned_data.png — Cleaned and categorized CSV preview with urgency and human-review flags.
+03_daily_summary.png — Daily summary preview showing category counts and urgent items first.
+
+These are visual previews generated from the actual project files, not screenshots of a live academy system.
+The original CSV and output files are included so the reviewer can independently rerun the pipeline.

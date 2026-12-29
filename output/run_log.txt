@@ -1,0 +1,6 @@
+Processed 20 enquiries.
+Cleaned data: /mnt/data/Day5_Enquiry_to_Summary_Pipeline/output/cleaned_enquiries.csv
+Daily summary: /mnt/data/Day5_Enquiry_to_Summary_Pipeline/output/daily_summary.txt
+Human review list: /mnt/data/Day5_Enquiry_to_Summary_Pipeline/output/human_review.csv
+
+Validation: 20 input rows processed; 20 cleaned rows written; enquiry IDs preserved.

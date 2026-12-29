@@ -1,0 +1,11 @@
+flowchart TD
+    A[Messy sample enquiries CSV] --> B[Python cleaning]
+    B --> C[Keyword categorization]
+    C --> D[Urgency and human-review flags]
+    D --> E[Cleaned enquiries CSV]
+    D --> F[Daily summary: category counts]
+    D --> G[Urgent items listed first]
+    D --> H[Separate human-review CSV/list]
+    I[Day 4 Prompt V2] --> J[Human drafts reply]
+    J --> K[Human checks facts and tone]
+    K --> L[Human sends manually]

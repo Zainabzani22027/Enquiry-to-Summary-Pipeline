@@ -1,0 +1,21 @@
+﻿enquiry_id,student_name,email,message,received_at,category,urgency,human_review
+E001,Ali Khan,ali.khan@example.com,I want to join your Python course. Please share details.,2026-12-29 08:10,Course Information,Normal,NO
+E002,Sara Ahmed,sara@example.com,What is the fee for the graphic design course?,2026-12-29 08:15,Fees,Normal,YES
+E003,Hassan Raza,hassan@example.com,I submitted my admission form yesterday but no confirmation received.,2026-12-29 08:22,General / Unclear,High,YES
+E004,Mina Noor,mina@example.com,Do you offer online classes for beginners?,2026-12-29 08:30,Course Information,Normal,YES
+E005,Usman Ali,usman@example.com,Your team has ignored my messages for days. I am very upset!,2026-12-29 08:36,Complaint,High,YES
+E006,Ayesha Malik,ayesha@example.com,Can you tell me the duration and schedule of the web development course?,2026-12-29 08:45,Course Information,Normal,YES
+E007,Bilal Shah,bilal.shah@example.com,I paid the admission fee but my payment is not showing.,2026-12-29 08:52,Admission & Payment,High,YES
+E008,Noor Fatima,noor@example.com,I need help. Please guide me.,2026-12-29 09:00,General / Unclear,Normal,YES
+E009,Hamza Iqbal,hamza@example.com,Is the Python course suitable for a complete beginner?,2026-12-29 09:08,Course Information,Normal,NO
+E010,Maryam Javed,maryam@example.com,Please share the current admission requirements for UI UX course.,2026-12-29 09:15,Course Information,Normal,YES
+E011,Zain Ali,zain@example.com,I cannot log in to the student portal. It says invalid password.,2026-12-29 09:24,Technical Support,High,YES
+E012,Hina Tariq,hina@example.com,Can I get a discount? It is too expensive for me.,2026-12-29 09:31,Fees,Normal,YES
+E013,Daniyal Khan,daniyal@example.com,I want to know which courses are available this month.,2026-12-29 09:40,Course Information,Normal,YES
+E014,Iqra Noor,iqra@example.com,I received the wrong course information from someone. Please clarify.,2026-12-29 09:48,Course Information,Normal,NO
+E015,Farhan Ahmed,farhan@example.com,My certificate has not arrived after completing the course.,2026-12-29 10:02,Course Information,High,NO
+E016,Laiba Aslam,laiba@example.com,Can you tell me about your academy?,2026-12-29 10:10,General / Unclear,Normal,YES
+E017,Omar Farooq,omar@example.com,I need the exact fee and payment account details before I transfer money.,2026-12-29 10:18,Admission & Payment,Normal,YES
+E018,Sana Rauf,sana@example.com,The website enquiry form keeps giving me an error.,2026-12-29 10:25,Technical Support,High,YES
+E019,Ahmed Raza,ahmed@example.com,Please cancel my application and confirm that it is cancelled.,2026-12-29 10:33,Admission & Payment,High,YES
+E020,Maham Aziz,maham@example.com,Is there any weekend batch for data analytics?,2026-12-29 10:41,Course Information,Normal,YES
